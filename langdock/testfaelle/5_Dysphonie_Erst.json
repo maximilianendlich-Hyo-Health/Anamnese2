@@ -1,0 +1,702 @@
+{
+  "schema": "HYO_Anamnese_Datenfelder.xlsx",
+  "payload_version": 1,
+  "gesendet_am": "2026-11-02T17:15:26.769Z",
+  "tinana_patient_id": "P-TEST-0005",
+  "therapeut": "MH",
+  "alter_monate": 943,
+  "diagnosegruppe": "ST2",
+  "stammdaten_enthalten": false,
+  "felder": {
+    "vo_icd10": "I63.5",
+    "vo_diagnosegruppe": "ST2",
+    "vo_leitsymptomatik": "a",
+    "vo_menge": "10",
+    "vo_frequenz": "2x wöchentlich",
+    "vo_hausbesuch": "nein",
+    "vo_terminart": "ERST",
+    "vo_bericht_angefordert": "ja",
+    "vo_vertretung": "SELBST",
+    "vo_einw_aufnahme": "JA",
+    "mv_vd_abgleich": "KONGR",
+    "mv_vd": "DYSPHON",
+    "mv_zus_dg_vorhanden": "nein",
+    "mv_phase": "POSTAK",
+    "mv_risiko": [
+      "KEINE"
+    ],
+    "mv_allergie_nahrung": [
+      "KEINE"
+    ],
+    "mv_allergie_material": [
+      "KEINE"
+    ],
+    "la_versorgung": [
+      "ANGEH",
+      "PD"
+    ],
+    "la_bezugsperson": "Max Muster (Sohn), +4917012345678",
+    "la_beruf_status": "RENTE",
+    "la_beruf": "Lehrerin",
+    "la_erstsprache_de": "ja",
+    "la_hoeren": "HG",
+    "la_sehen": "BRILLE",
+    "dp_hno_befund": "JA",
+    "dp_hno_datum": "2026-10",
+    "dp_hno_diagnose": [
+      "KNOET"
+    ],
+    "dp_notfall": [
+      "KEINE"
+    ],
+    "dp_warnzeichen": [
+      "KEINE"
+    ],
+    "dp_beginn": "SCHLEICH",
+    "dp_verlauf": "SCHWANK",
+    "dp_ausloeser": [
+      "UEBERL"
+    ],
+    "dp_beschwerden": [
+      "HEISER",
+      "ERMUED"
+    ],
+    "dp_koerper": [
+      "RAEUSP",
+      "GLOBUS"
+    ],
+    "dp_vorerkrankung": [
+      "SD_OP"
+    ],
+    "dp_medikamente": [
+      "INH_KORT"
+    ],
+    "dp_rauchen": "NIE",
+    "dp_stimmhygiene": [
+      "TRINK",
+      "LAERM"
+    ],
+    "dp_anforderung": [
+      "LEHR",
+      "KINDER"
+    ],
+    "dp_situationen": [
+      "TEL",
+      "LAERM"
+    ],
+    "dp_belastung": [
+      "SORGE"
+    ],
+    "dp_psych_vorerk": "NEIN",
+    "dp_uebungszeit": "5_10",
+    "pb_atemmuster": "KLAV",
+    "pb_tonus": "HYPER",
+    "pb_funktion": [
+      "EINS_HART"
+    ],
+    "pb_stimmlage": "ANGEM",
+    "pb_r": "1",
+    "pb_b": "2",
+    "pb_h": "2",
+    "pb_aphonie": "KEINE",
+    "pb_vox_status": "DURCHF",
+    "pb_avqi": 4.1,
+    "pb_abi": 3.8,
+    "pb_mpt": 11.5,
+    "pb_sz": 1.6,
+    "pb_spl": "62",
+    "pb_rufstimme": "EINGE",
+    "pb_belastung": "VERSCHL",
+    "pb_vhi_status": "JA",
+    "pb_vhi": "21",
+    "pb_selbst_heute": "2",
+    "pb_einordnung": "ORG",
+    "pe_status": "ABGESCHL",
+    "pe_indikation": "JA",
+    "pe_schwerpunkte": [
+      "BERAT",
+      "SOVT",
+      "TRANSF"
+    ],
+    "pe_ziel_situation": "BERUF",
+    "pe_ziel_smart": "Hält 4 Unterrichtsstunden am Stück ohne Heiserkeit und Halsschmerz durch, an 4 von 5 Schultagen, bis 15.02.2027",
+    "pe_gas_ausgang": "M1",
+    "pe_funkt_mass": "MPT",
+    "pe_funkt_ziel": 15,
+    "pe_frequenz": "W2",
+    "pe_dauer": "45",
+    "pe_empf_arzt": [
+      "DG"
+    ],
+    "pe_bericht": "VOLL"
+  },
+  "lesbar": [
+    {
+      "id": "VO-14",
+      "abschnitt": "1 Verordnungsdaten",
+      "gruppe": "Verordnung",
+      "feld": "Diagnose (ICD-10-GM)",
+      "wert": "I63.5"
+    },
+    {
+      "id": "VO-15",
+      "abschnitt": "1 Verordnungsdaten",
+      "gruppe": "Verordnung",
+      "feld": "Diagnosegruppe",
+      "wert": "Funktionell bedingte Erkrankungen der Stimme"
+    },
+    {
+      "id": "VO-16",
+      "abschnitt": "1 Verordnungsdaten",
+      "gruppe": "Verordnung",
+      "feld": "Leitsymptomatik",
+      "wert": "a"
+    },
+    {
+      "id": "VO-19",
+      "abschnitt": "1 Verordnungsdaten",
+      "gruppe": "Verordnung",
+      "feld": "Verordnungsmenge",
+      "wert": "10"
+    },
+    {
+      "id": "VO-20",
+      "abschnitt": "1 Verordnungsdaten",
+      "gruppe": "Verordnung",
+      "feld": "Therapiefrequenz",
+      "wert": "2x wöchentlich"
+    },
+    {
+      "id": "VO-21",
+      "abschnitt": "1 Verordnungsdaten",
+      "gruppe": "Verordnung",
+      "feld": "Hausbesuch",
+      "wert": "nein"
+    },
+    {
+      "id": "VO-25",
+      "abschnitt": "1 Verordnungsdaten",
+      "gruppe": "Aufnahme",
+      "feld": "Untersuchung",
+      "wert": "Erstuntersuchung"
+    },
+    {
+      "id": "VO-26",
+      "abschnitt": "1 Verordnungsdaten",
+      "gruppe": "Bericht und Einwilligung",
+      "feld": "Therapiebericht angefordert (Muster 13)",
+      "wert": "ja"
+    },
+    {
+      "id": "VO-27",
+      "abschnitt": "1 Verordnungsdaten",
+      "gruppe": "Bericht und Einwilligung",
+      "feld": "Einwilligung / Vertretung",
+      "wert": "selbst"
+    },
+    {
+      "id": "VO-28",
+      "abschnitt": "1 Verordnungsdaten",
+      "gruppe": "Bericht und Einwilligung",
+      "feld": "Einwilligung Audio-, Video- und Fotoaufnahmen",
+      "wert": "liegt vor"
+    },
+    {
+      "id": "MV-05",
+      "abschnitt": "2 Medizinische Vorgeschichte",
+      "gruppe": "Verdachtsdiagnose und Abklärung",
+      "feld": "Logopädische Verdachtsdiagnose",
+      "wert": "kongruent mit HMVO"
+    },
+    {
+      "id": "MV-06",
+      "abschnitt": "2 Medizinische Vorgeschichte",
+      "gruppe": "Verdachtsdiagnose und Abklärung",
+      "feld": "Behandlungsfeld",
+      "wert": "Stimme / Dysphonie (Erwachsene)"
+    },
+    {
+      "id": "MV-32",
+      "abschnitt": "2 Medizinische Vorgeschichte",
+      "gruppe": "Verdachtsdiagnose und Abklärung",
+      "feld": "Zusätzliches Behandlungsfeld aus logopädischer Sicht",
+      "wert": "nein"
+    },
+    {
+      "id": "MV-46",
+      "abschnitt": "2 Medizinische Vorgeschichte",
+      "gruppe": "Krankheitsphase und Risiken",
+      "feld": "Krankheitsphase",
+      "wert": "postakut (< 6 Monate)"
+    },
+    {
+      "id": "MV-15",
+      "abschnitt": "2 Medizinische Vorgeschichte",
+      "gruppe": "Krankheitsphase und Risiken",
+      "feld": "Allgemeine Risikofaktoren",
+      "wert": "keine"
+    },
+    {
+      "id": "MV-22",
+      "abschnitt": "2 Medizinische Vorgeschichte",
+      "gruppe": "Allergien",
+      "feld": "Nahrungsmittelallergien",
+      "wert": "keine bekannt"
+    },
+    {
+      "id": "MV-24",
+      "abschnitt": "2 Medizinische Vorgeschichte",
+      "gruppe": "Allergien",
+      "feld": "Materialallergien",
+      "wert": "keine bekannt"
+    },
+    {
+      "id": "LA-01",
+      "abschnitt": "3 Lebenssituation & Alltag",
+      "gruppe": "Versorgung",
+      "feld": "Häusliche Versorgung",
+      "wert": "Unterstützung durch Angehörige; ambulanter Pflegedienst"
+    },
+    {
+      "id": "LA-03",
+      "abschnitt": "3 Lebenssituation & Alltag",
+      "gruppe": "Versorgung",
+      "feld": "Bezugsperson / Kontakt",
+      "wert": "Max Muster (Sohn), +4917012345678"
+    },
+    {
+      "id": "LA-04",
+      "abschnitt": "3 Lebenssituation & Alltag",
+      "gruppe": "Beruf",
+      "feld": "Berufliche Situation",
+      "wert": "in Rente"
+    },
+    {
+      "id": "LA-06",
+      "abschnitt": "3 Lebenssituation & Alltag",
+      "gruppe": "Beruf",
+      "feld": "Beruf (aktuell bzw. zuletzt)",
+      "wert": "Lehrerin"
+    },
+    {
+      "id": "LA-07",
+      "abschnitt": "3 Lebenssituation & Alltag",
+      "gruppe": "Kommunikation",
+      "feld": "Erstsprache Deutsch",
+      "wert": "ja"
+    },
+    {
+      "id": "LA-09",
+      "abschnitt": "3 Lebenssituation & Alltag",
+      "gruppe": "Rahmenbedingungen",
+      "feld": "Hören",
+      "wert": "Hörgerät"
+    },
+    {
+      "id": "LA-10",
+      "abschnitt": "3 Lebenssituation & Alltag",
+      "gruppe": "Rahmenbedingungen",
+      "feld": "Sehen",
+      "wert": "Brille"
+    },
+    {
+      "id": "DP-01",
+      "abschnitt": "5 Dysphonie-Anamnese",
+      "gruppe": "Ärztlicher Befund",
+      "feld": "HNO-/phoniatrischer Befund liegt vor",
+      "wert": "ja (Arztbrief/Verordnung)"
+    },
+    {
+      "id": "DP-02",
+      "abschnitt": "5 Dysphonie-Anamnese",
+      "gruppe": "Ärztlicher Befund",
+      "feld": "Datum des Befunds",
+      "wert": "2026-10"
+    },
+    {
+      "id": "DP-03",
+      "abschnitt": "5 Dysphonie-Anamnese",
+      "gruppe": "Ärztlicher Befund",
+      "feld": "Laryngoskopischer/stroboskopischer Befund",
+      "wert": "Stimmlippenknötchen"
+    },
+    {
+      "id": "DP-05",
+      "abschnitt": "5 Dysphonie-Anamnese",
+      "gruppe": "Red Flags",
+      "feld": "Notfallzeichen (sofort 112)",
+      "wert": "keine"
+    },
+    {
+      "id": "DP-21",
+      "abschnitt": "5 Dysphonie-Anamnese",
+      "gruppe": "Red Flags",
+      "feld": "Warnzeichen – zeitnahe ärztliche Abklärung",
+      "wert": "keine"
+    },
+    {
+      "id": "DP-06",
+      "abschnitt": "5 Dysphonie-Anamnese",
+      "gruppe": "Beginn & Verlauf",
+      "feld": "Beginn der Stimmveränderung",
+      "wert": "schleichend"
+    },
+    {
+      "id": "DP-07",
+      "abschnitt": "5 Dysphonie-Anamnese",
+      "gruppe": "Beginn & Verlauf",
+      "feld": "Verlauf seit Beginn",
+      "wert": "schwankend"
+    },
+    {
+      "id": "DP-08",
+      "abschnitt": "5 Dysphonie-Anamnese",
+      "gruppe": "Beginn & Verlauf",
+      "feld": "Mögliche Auslöser",
+      "wert": "Stimmüberlastung"
+    },
+    {
+      "id": "DP-09",
+      "abschnitt": "5 Dysphonie-Anamnese",
+      "gruppe": "Beschwerden",
+      "feld": "Stimmklang und Stimmleistung (Sicht Patient:in)",
+      "wert": "heiser / rau; ermüdet schnell / schlechter nach Belastung"
+    },
+    {
+      "id": "DP-10",
+      "abschnitt": "5 Dysphonie-Anamnese",
+      "gruppe": "Beschwerden",
+      "feld": "Körperliche Begleitbeschwerden",
+      "wert": "Räusperzwang / Hustenreiz; Kloß-/Globusgefühl"
+    },
+    {
+      "id": "DP-11",
+      "abschnitt": "5 Dysphonie-Anamnese",
+      "gruppe": "Einflussfaktoren",
+      "feld": "Vorerkrankungen und Eingriffe mit Stimmbezug",
+      "wert": "Schilddrüsenerkrankung / -operation"
+    },
+    {
+      "id": "DP-12",
+      "abschnitt": "5 Dysphonie-Anamnese",
+      "gruppe": "Einflussfaktoren",
+      "feld": "Medikamente mit Stimmbezug",
+      "wert": "inhalative Kortikosteroide"
+    },
+    {
+      "id": "DP-13",
+      "abschnitt": "5 Dysphonie-Anamnese",
+      "gruppe": "Einflussfaktoren",
+      "feld": "Rauchen",
+      "wert": "nie"
+    },
+    {
+      "id": "DP-14",
+      "abschnitt": "5 Dysphonie-Anamnese",
+      "gruppe": "Einflussfaktoren",
+      "feld": "Stimmbelastende Gewohnheiten und Bedingungen",
+      "wert": "trinkt wenig (< 1,5 l/Tag); viel Sprechen in Lärm"
+    },
+    {
+      "id": "DP-16",
+      "abschnitt": "5 Dysphonie-Anamnese",
+      "gruppe": "Aktivität & Partizipation",
+      "feld": "Stimmintensive Bereiche (Beruf und privat)",
+      "wert": "Lehrkraft / Erzieher:in; Kinder-/Enkelbetreuung"
+    },
+    {
+      "id": "DP-18",
+      "abschnitt": "5 Dysphonie-Anamnese",
+      "gruppe": "Aktivität & Partizipation",
+      "feld": "Schwierige Situationen im Alltag",
+      "wert": "Telefonieren; laute Umgebung"
+    },
+    {
+      "id": "DP-19",
+      "abschnitt": "5 Dysphonie-Anamnese",
+      "gruppe": "Personenbezogene Faktoren",
+      "feld": "Psychosoziale Belastung / Sorge",
+      "wert": "Sorge vor ernster Erkrankung"
+    },
+    {
+      "id": "DP-22",
+      "abschnitt": "5 Dysphonie-Anamnese",
+      "gruppe": "Personenbezogene Faktoren",
+      "feld": "Bekannte psychische Vorerkrankung",
+      "wert": "nein"
+    },
+    {
+      "id": "DP-20",
+      "abschnitt": "5 Dysphonie-Anamnese",
+      "gruppe": "Personenbezogene Faktoren",
+      "feld": "Mögliche tägliche Übungszeit",
+      "wert": "5–10 Min."
+    },
+    {
+      "id": "PB-19",
+      "abschnitt": "6 Befund Stimme",
+      "gruppe": "Beobachtung",
+      "feld": "Atemmuster",
+      "wert": "clavikulär (Hochatmung)"
+    },
+    {
+      "id": "PB-20",
+      "abschnitt": "6 Befund Stimme",
+      "gruppe": "Beobachtung",
+      "feld": "Haltung / Tonus",
+      "wert": "Hypertonus"
+    },
+    {
+      "id": "PB-02",
+      "abschnitt": "6 Befund Stimme",
+      "gruppe": "Beobachtung",
+      "feld": "Haltung und Stimmeinsatz",
+      "wert": "harter Stimmeinsatz"
+    },
+    {
+      "id": "PB-03",
+      "abschnitt": "6 Befund Stimme",
+      "gruppe": "Beobachtung",
+      "feld": "Mittlere Sprechstimmlage",
+      "wert": "angemessen"
+    },
+    {
+      "id": "PB-04",
+      "abschnitt": "6 Befund Stimme",
+      "gruppe": "RBH",
+      "feld": "R – Rauigkeit",
+      "wert": "1 – gering"
+    },
+    {
+      "id": "PB-05",
+      "abschnitt": "6 Befund Stimme",
+      "gruppe": "RBH",
+      "feld": "B – Behauchtheit",
+      "wert": "2 – mittelgradig"
+    },
+    {
+      "id": "PB-06",
+      "abschnitt": "6 Befund Stimme",
+      "gruppe": "RBH",
+      "feld": "H – Heiserkeit (Gesamt)",
+      "wert": "2 – mittelgradig"
+    },
+    {
+      "id": "PB-21",
+      "abschnitt": "6 Befund Stimme",
+      "gruppe": "Aphonie",
+      "feld": "Aphonie",
+      "wert": "keine"
+    },
+    {
+      "id": "PB-07",
+      "abschnitt": "6 Befund Stimme",
+      "gruppe": "VOXplot",
+      "feld": "Akustische Analyse VOXplot",
+      "wert": "durchgeführt, SNR-Prüfung bestanden"
+    },
+    {
+      "id": "PB-08",
+      "abschnitt": "6 Befund Stimme",
+      "gruppe": "VOXplot",
+      "feld": "AVQI",
+      "wert": "4.1"
+    },
+    {
+      "id": "PB-09",
+      "abschnitt": "6 Befund Stimme",
+      "gruppe": "VOXplot",
+      "feld": "ABI",
+      "wert": "3.8"
+    },
+    {
+      "id": "PB-10",
+      "abschnitt": "6 Befund Stimme",
+      "gruppe": "Messwerte",
+      "feld": "Tonhaltedauer [a:]",
+      "wert": "11.5"
+    },
+    {
+      "id": "PB-11",
+      "abschnitt": "6 Befund Stimme",
+      "gruppe": "Messwerte",
+      "feld": "s/z-Quotient",
+      "wert": "1.6"
+    },
+    {
+      "id": "PB-12",
+      "abschnitt": "6 Befund Stimme",
+      "gruppe": "Messwerte",
+      "feld": "Lautstärke Sprechstimme",
+      "wert": "62"
+    },
+    {
+      "id": "PB-13",
+      "abschnitt": "6 Befund Stimme",
+      "gruppe": "Messwerte",
+      "feld": "Rufstimme",
+      "wert": "eingeschränkt"
+    },
+    {
+      "id": "PB-14",
+      "abschnitt": "6 Befund Stimme",
+      "gruppe": "Belastbarkeit",
+      "feld": "Stimmliche Belastbarkeit (lautes Lesen 5–10 Min.)",
+      "wert": "Klangverschlechterung oder Missempfindung"
+    },
+    {
+      "id": "PB-15",
+      "abschnitt": "6 Befund Stimme",
+      "gruppe": "Selbsteinschätzung",
+      "feld": "VHI-12 ausgefüllt",
+      "wert": "ausgefüllt"
+    },
+    {
+      "id": "PB-16",
+      "abschnitt": "6 Befund Stimme",
+      "gruppe": "Selbsteinschätzung",
+      "feld": "VHI-12 Summenwert",
+      "wert": "21"
+    },
+    {
+      "id": "PB-18",
+      "abschnitt": "6 Befund Stimme",
+      "gruppe": "Selbsteinschätzung",
+      "feld": "Selbsteinschätzung Stimme heute (VHI-12-Bogen)",
+      "wert": "2 – mittelgradig gestört"
+    },
+    {
+      "id": "PB-17",
+      "abschnitt": "6 Befund Stimme",
+      "gruppe": "Einordnung",
+      "feld": "Einordnung nach Befund",
+      "wert": "organisch (ST1)"
+    },
+    {
+      "id": "PE-01",
+      "abschnitt": "7 Abschluss Erstdiagnostik",
+      "gruppe": "Diagnostik",
+      "feld": "Status Erstdiagnostik",
+      "wert": "abgeschlossen"
+    },
+    {
+      "id": "PE-02",
+      "abschnitt": "7 Abschluss Erstdiagnostik",
+      "gruppe": "Diagnostik",
+      "feld": "Therapieindikation",
+      "wert": "ja"
+    },
+    {
+      "id": "PE-03",
+      "abschnitt": "7 Abschluss Erstdiagnostik",
+      "gruppe": "Therapieplanung",
+      "feld": "Therapieschwerpunkte",
+      "wert": "Beratung / Stimmhygiene; Phonation / Resonanz (z. B. SOVT); Transfer Beruf / Alltag"
+    },
+    {
+      "id": "PE-04",
+      "abschnitt": "7 Abschluss Erstdiagnostik",
+      "gruppe": "Teilhabeziel",
+      "feld": "Alltagssituation des Teilhabeziels",
+      "wert": "berufliche Sprechsituation (z. B. Unterricht)"
+    },
+    {
+      "id": "PE-05",
+      "abschnitt": "7 Abschluss Erstdiagnostik",
+      "gruppe": "Teilhabeziel",
+      "feld": "Teilhabeziel (SMART) = GAS-Stufe 0",
+      "wert": "Hält 4 Unterrichtsstunden am Stück ohne Heiserkeit und Halsschmerz durch, an 4 von 5 Schultagen, bis 15.02.2027"
+    },
+    {
+      "id": "PE-06",
+      "abschnitt": "7 Abschluss Erstdiagnostik",
+      "gruppe": "Teilhabeziel",
+      "feld": "GAS-Ausgangsstufe",
+      "wert": "−1"
+    },
+    {
+      "id": "PE-07",
+      "abschnitt": "7 Abschluss Erstdiagnostik",
+      "gruppe": "Funktionsziel",
+      "feld": "Funktionsziel – Messgröße",
+      "wert": "Tonhaltedauer (s)"
+    },
+    {
+      "id": "PE-08",
+      "abschnitt": "7 Abschluss Erstdiagnostik",
+      "gruppe": "Funktionsziel",
+      "feld": "Funktionsziel – Zielwert bis Verordnungsende",
+      "wert": "15"
+    },
+    {
+      "id": "PE-09",
+      "abschnitt": "7 Abschluss Erstdiagnostik",
+      "gruppe": "Therapieplanung",
+      "feld": "Frequenz",
+      "wert": "2× pro Woche"
+    },
+    {
+      "id": "PE-10",
+      "abschnitt": "7 Abschluss Erstdiagnostik",
+      "gruppe": "Therapieplanung",
+      "feld": "Dauer der Einheit",
+      "wert": "45 Minuten"
+    },
+    {
+      "id": "PE-11",
+      "abschnitt": "7 Abschluss Erstdiagnostik",
+      "gruppe": "Therapieplanung",
+      "feld": "Empfehlungen an Ärzt:in",
+      "wert": "Diagnosegruppe auf der Verordnung prüfen (passt nicht zum Befund)"
+    },
+    {
+      "id": "PE-12",
+      "abschnitt": "7 Abschluss Erstdiagnostik",
+      "gruppe": "Bericht",
+      "feld": "Bericht an Zuweiser:in",
+      "wert": "ausführlicher Bericht (auf Verordnung angefordert)"
+    }
+  ],
+  "screening": [
+    {
+      "sc_modul": "DYSPHON",
+      "sc_instrument": "DYSPHON-S1",
+      "sc_datum": "2026-11-02",
+      "sc_score": "R1 B2 H2",
+      "sc_einordnung": "AUFF",
+      "sc_konsequenz": [
+        "TH"
+      ]
+    },
+    {
+      "sc_modul": "DYSPHON",
+      "sc_instrument": "DYSPHON-S2",
+      "sc_datum": "2026-11-02",
+      "sc_score": "11,5 s · s/z 1,6",
+      "sc_einordnung": "AUFF",
+      "sc_konsequenz": [
+        "TH"
+      ]
+    },
+    {
+      "sc_modul": "DYSPHON",
+      "sc_instrument": "DYSPHON-S3",
+      "sc_datum": "2026-11-02",
+      "sc_score": "21",
+      "sc_einordnung": "AUFF",
+      "sc_konsequenz": [
+        "TH"
+      ]
+    },
+    {
+      "sc_modul": "DYSPHON",
+      "sc_instrument": "DYSPHON-S4",
+      "sc_datum": "2026-11-02",
+      "sc_score": "AVQI 4,1 · ABI 3,8",
+      "sc_einordnung": "AUFF",
+      "sc_konsequenz": [
+        "TH"
+      ]
+    }
+  ]
+}
